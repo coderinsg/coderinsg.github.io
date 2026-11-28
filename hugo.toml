@@ -14,8 +14,4 @@ paginationSize = 100
 
 [[params.menu]]
 name = "home"
-url = "/"
-
-[[params.menu]]
-name = "posts"
 url = "/posts"
