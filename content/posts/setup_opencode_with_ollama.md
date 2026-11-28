@@ -1,5 +1,5 @@
 +++
-title = 'Setup_Opencode_Container_with_Ollama'
+title = 'Setup Opencode Container with Ollama'
 date = 2026-11-28T05:28:47Z
 draft = false
 +++
