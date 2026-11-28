@@ -27,6 +27,13 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Install Go
+        if: hashFiles('go.mod') != ''
+        uses: actions/setup-go@v7
+        with:
+          go-version: ${{ env.GO_VERSION }}
+          cache: false
+
       - name: Checkout
         uses: actions/checkout@v7
         with:
@@ -41,13 +48,6 @@ jobs:
       - name: Create a local tools directory
         run: |
           mkdir -p "${HOME}/.local"
-
-      - name: Install Go
-        if: hashFiles('go.mod') != ''
-        uses: actions/setup-go@v7
-        with:
-          go-version: ${{ env.GO_VERSION }}
-          cache: false
 
       - name: Install Node.js
         if: hashFiles('package-lock.json') != ''
