@@ -1,7 +1,7 @@
 +++
 title = 'Setup_Opencode_Container_with_Ollama'
 date = 2026-11-28T05:28:47Z
-draft = true
+draft = false
 +++
 
 # Goal

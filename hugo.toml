@@ -3,15 +3,19 @@ languageCode = "en-us"
 title = "Coder in SG | Tech Notes"
 theme = "typo"
 
-[[menu.main]]
-  identifier = "posts"
-  name = "Notes & Tips"
-  url = "/posts/"
-  weight = 10
+[params]
+theme = "auto"
 
-[[menu.main]]
-  identifier = "resume"
-  name = "Resume"
-  url = "/resume/"
-  weight = 20
+[params.lists]
+mainSection = "posts"
+homeCollectionTitle = "Posts"
+homeCollection = "posts"
+paginationSize = 100
 
+[[params.menu]]
+name = "home"
+url = "/"
+
+[[params.menu]]
+name = "posts"
+url = "/posts"
