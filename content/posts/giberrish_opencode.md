@@ -13,8 +13,8 @@ Missing terminal definition for both colors and mouse cause macOS to terminal to
 # Steps
 Wrong way to start Opencode docker container:
 `docker run -it --name opencode ghcr.io/anomalyco/opencode:2.0.0`
-![Gibberish Opencode](../../static/images/giber_opencode.jpg)
+![Gibberish Opencode](/static/images/giber_opencode.jpg)
 
 Correct way to start Opencode docker contaienr:
 `docker run -it --name opencode -e TERM=xterm-256color ghcr.io/anomalyco/opencode:2.0.0`
-![Nicely formatted Opencode](../../static/images/niceformat_opencode.png)
+![Nicely formatted Opencode](/static/images/niceformat_opencode.png)
