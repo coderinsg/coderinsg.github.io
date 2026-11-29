@@ -2,6 +2,8 @@ baseURL = "https://coderinsg.github.io"
 languageCode = "en-us"
 title = "Coder in SG | Tech Notes"
 theme = "typo"
+enableRobotsTXT = true
+
 
 [params]
 theme = "auto"

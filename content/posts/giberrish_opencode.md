@@ -2,6 +2,8 @@
 title = 'Giberrish Opencode'
 date = 2026-11-28T09:23:40Z
 draft = false
+description: "Step-by-step guide to fixing gibberish display when running Opencode as Container."
+tags: ["docker", "opencode", "ascii-code", "ansi"]
 +++
 
 # Goal
